@@ -7,7 +7,7 @@ Pursuing my childhood dream of web development and bringing my electrical engine
 
 ---
 
-## `whoami`
+## `who am i`
 
 ```js
 function whoami(Thierry) {
