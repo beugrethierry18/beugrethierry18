@@ -1,13 +1,14 @@
-# Beugre Aka Athanase Thierry
+<h1 align="center">Beugre Aka Athanase Thierry</h1>
 
-**Junior Full-Stack Developer · HackYourFuture Denmark**  
-Pursuing my childhood dream of web development and bringing my electrical engineering background into the software I build.
-
-📍 Copenhagen, Denmark
+<p align="center">
+  <strong>Junior Full-Stack Developer · HackYourFuture Denmark</strong><br>
+  Pursuing my childhood dream of web development and bringing my electrical engineering background into the software I build.<br>
+  📍 Copenhagen, Denmark
+</p>
 
 ---
 
-## `who am i`
+## `whoami`
 
 ```js
 function whoami(Thierry) {
@@ -107,6 +108,8 @@ I am open to **internships, junior full-stack roles and other opportunities** wh
 
 Have a project or opportunity in mind? I’d be glad to connect and discuss how my web development skills and engineering background could contribute. Feel free to reach out using the links below.
 
-<a href="https://github.com/beugrethierry18"><img alt="GitHub profile" src="https://img.shields.io/badge/%20-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/aka-athanase-thierry-beugre-500884163/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:beugreakath18@gmail.com"><img alt="Email Thierry" src="https://img.shields.io/badge/%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<p align="center">
+  <a href="https://github.com/beugrethierry18"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/aka-athanase-thierry-beugre-500884163/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:beugreakath18@gmail.com"><img alt="Email Thierry" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
