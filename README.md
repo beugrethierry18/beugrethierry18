@@ -1,51 +1,112 @@
-# Thierry Beugre — Portfolio-Blog Bilingue (FR / EN) & Démos Interactives
+# Beugre Aka Athanase Thierry
 
-Portfolio bilingue de **Thierry Beugre, ingénieur électricien et apprenant en développement Web chez HackYourFuture au Danemark**. Il présente mon parcours d'apprentissage et mon objectif de trouver un stage pour progresser en équipe et contribuer au secteur tech, en reliant progressivement mon expérience en énergie et télécoms au Web, aux infrastructures intelligentes et à l'IoT.
+**Junior Full-Stack Developer · HackYourFuture Denmark**  
+Pursuing my childhood dream of web development and bringing my electrical engineering background into the software I build.
 
----
-
-## ✨ Nouveautés de cette refonte
-
-- **Bilinguisme intégral FR / EN** (switch permanent dans la barre de navigation + sauvegarde `localStorage`), incluant toutes les sections et les 13 démos interactives.
-- **Journal d'Évolution (Portfolio-Blog)** : récit chronologique de l'ingénierie terrain à la formation HYF, aux projets Web et à l'objectif de contribuer aux secteurs énergie, infrastructures intelligentes et IoT au Danemark.
-- **Cursus HackYourFuture Foundation interactif (11 modules)** : barre de progression globale (86% / 10 sur 11), mise en surbrillance de **Intro to Agile** (terminé la semaine dernière) et de **Career Training** (en cours, fin ce dimanche) avec inspecteur détaillé.
-- **Projets, tests et vues source** :
-  - Les filtres bilingues incluent les catégories réellement utilisées par les projets; le compteur « Tous / All » est calculé à partir du catalogue.
-  - **Lancer le test** conserve les exercices interactifs dans `#demo-modal`.
-  - **Grandeur nature** ouvre directement les pages HTML locales disponibles lorsque `index.html` est ouvert en `file://`. En hébergement, les chemins locaux sont remplacés par une vue source structurée avec liens GitHub vérifiés, objectif et extrait de code.
-  - Les sources sont organisées dans des dépôts séparés : `practice-js-suite`, `gemini-backend`, `web-showcase-pack`, `recipe-app` et `portfolio`. Les projets déjà hébergés dans `hyf-foundation`, `Study_groupApp`, `My-perso-exercises` et `HYF_week-1` restent dans leurs dépôts respectifs.
-- **Contact pratique** : le formulaire prépare un courriel prérempli vers `beugreakath18@gmail.com`; l’icône Email de « Retrouvez-moi » copie l’adresse et affiche une confirmation, sans afficher l’adresse ni ajouter un bouton de copie séparé.
-- **Prévention des erreurs JavaScript** : les dépendances essentielles sont vérifiées au démarrage, les erreurs non interceptées affichent un message bilingue avec option de rechargement, et les préférences continuent de fonctionner si le stockage du navigateur est indisponible.
-- **Réseaux sociaux** : les liens GitHub, LinkedIn, CodePen et freeCodeCamp sont dans « Retrouvez-moi »; freeCodeCamp reprend l’icône Font Awesome utilisée dans l’exercice HYF.
-- **Confidentialité des aperçus** : Study Group et Family Hub utilisent des visuels neutres; les noms de membres, les détails familiaux/budgétaires et l'ancienne capture du portfolio ne sont pas publiés.
-- **Validation de fin de cours protégée par code** :
-  - Dans la section **Cursus HackYourFuture**, entrez le code secret **`HYF2026`** pour déverrouiller l'édition des modules et marquer *Career Training* (ou tout autre cours) comme terminé (`localStorage`). Pour changer ce code, calculez le nouveau hash FNV-1a dans `script.js` (`EXPECTED_CODE_HASH`).
-  - **Inclus** : `devin/recipeApp` (`recipe-app` & `render`), `hyf-foundation` (toutes branches : HTML/CSS, Git, AI, JS Weeks 1–4, Web Architecture, Database SQLite, Intro-to-Backend, Intro-to-Frontend), `Practice Thierry` (`Study-JS`, `Gemini-Javascript`, `Gemini-backend`, `Faiz Dev`, `Navbar`, `HYF-week 1`, `Test`, `git-practice`), GitHub (`WaveRivers-surf-school`, `Order-Form`), et Vibe Coding (`study-Group`, `app famille`).
-  - **Strictement exclus** : `hyf-classroom`, `StilleOgRolligTV`, et `Study-Group-HYF-CONSERVE` (aucun doublon).
+📍 Copenhagen, Denmark
 
 ---
 
-## 📁 Architecture des fichiers
+## `whoami`
 
-```text
-portfolio/
-├── index.html         # Structure sémantique (Hero, About, Evolution Log, HYF Roadmap, Projects, Contact)
-├── style.css          # Thème Dark/Light, Smooth Scroll, Responsive Grid, Timeline & Modal styles
-├── projects-data.js   # Dictionnaire FR/EN, cursus HYF, Evolution Log & catalogue des 13 projets
-├── demos.js           # Moteur universel des 13 simulateurs interactifs & aperçus de code
-├── fullviews.js       # Vues des sources locales et dossiers de code
-├── script.js          # Contrôleur principal (i18n, thème, scroll-spy, IntersectionObserver, filtres)
-└── README.md          # Documentation
+```js
+function whoami(Thierry) {
+  const profile = [
+    `${Thierry.name} — ${Thierry.role}`,
+    Thierry.journey,
+    `Open to: ${Thierry.openTo.join(", ")}`,
+    "What I bring:",
+  ];
+
+  for (let i = 0; i < Thierry.strengths.length; i += 1) {
+    profile.push(`+ ${Thierry.strengths[i]}`);
+  }
+
+  return profile.join("\n");
+}
+
+console.log(
+  whoami({
+    name: "Thierry Beugre",
+    role: "Junior Full-Stack Developer",
+    journey: "Turning a childhood dream into a career in web development.",
+    openTo: ["internships", "junior roles", "other opportunities"],
+    strengths: [
+      "Building frontend and backend projects",
+      "Structured problem-solving and reliability",
+      "Engineering experience as a practical advantage",
+    ],
+  }),
+);
 ```
 
+## My path into web development
+
+Building for the web application has always been a childhood dream. I am now pursuing it as a **Junior Full-Stack Developer**, developing practical skills through **HackYourFuture Denmark** and hands-on projects. My electrical engineering background supports this path with systems thinking, structured troubleshooting and a focus on reliability—strengths I bring to creating responsive interfaces and connecting them to backend logic.
+
+I am especially interested in bringing both fields together through useful web applications for energy, smart infrastructure and IoT. Over nine years in electrical engineering and telecoms, I contributed to maintenance across 260 telecom sites, generator commissioning and a 60-generator refurbishment programme—experience that gives me a practical perspective on the systems software can support.
+
+## My current full-stack toolkit
+
+| Area                 | Technologies and practice                            |
+| -------------------- | ---------------------------------------------------- |
+| Front end            | HTML5, CSS3, JavaScript (ES6), responsive interfaces |
+| Back end             | Node.js, Express, REST APIs                          |
+| Data                 | SQL, relational databases, Knex.js, SQLite           |
+| Development workflow | Git, GitHub, testing, code reviews, Vercel           |
+
+## Selected projects
+
+| Project                                                                           | What it demonstrates                                                                              |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| [Study Group Scheduling App](https://sudygroupapp.vercel.app/)                    | A responsive scheduling application built to help a study group coordinate shared study sessions. |
+| [Recipe CRUD App](https://github.com/beugrethierry18/recipe-app)                  | A full-stack practice app with an Express REST API, SQLite and a dynamic interface.               |
+| [Gemini Backend](https://github.com/beugrethierry18/gemini-backend)               | Backend learning project exploring server-side JavaScript and Gemini integration.                 |
+| [JavaScript Practice Suite](https://github.com/beugrethierry18/practice-js-suite) | Small exercises for practising JavaScript fundamentals and problem solving.                       |
+| [Web Showcase Pack](https://github.com/beugrethierry18/web-showcase-pack)         | A collection of responsive web exercises and learning projects.                                   |
+| [Bilingual Portfolio](https://github.com/beugrethierry18/portfolio)               | My FR/EN portfolio, learning log, source views and interactive project demos.                     |
+| [HackYourFuture Coursework](https://github.com/beugrethierry18/hyf-foundation)    | Coursework and practice from the HackYourFuture web development programme.                        |
+
+## Professional experience — a complementary foundation
+
+- **Technical Manager — CONFORE SARL** · Abidjan · 2016–2020 and 2022–2026  
+  Coordinated electromechanical and generator maintenance, supported field diagnostics and led technical teams.
+- **Operations Manager / Workshop Chief — NIC SERVICE** · Bonoua · 2020–2021  
+  Coordinated workshop operations, delivery planning, quality and workplace safety.
+- **Works Coordinator — CIMAT INDUSTRY** · Abidjan · 2021–2022  
+  Supported engineering studies, site surveys, execution planning, budgets and progress reporting.
+- **Works Coordinator – Invoicing — REIME CI** · Abidjan · 2022  
+  Coordinated daily field operations and checked technical reports against client billing.
+
+## Education
+
+- **Web Development Programme (Full-Stack Foundations)** — HackYourFuture Denmark · 2026–present
+- **Professional Bachelor’s Degree in Electrical Engineering** — GROUPE ITA Ingénierie · 2020–2021
+- **BTS in Production Systems Maintenance** — Lycée Technique d'Abidjan · 2014–2015
+
+## Certifications & languages
+
+- Project Planning, Monitoring & Evaluation (MS Project) — Cabinet FISCA · 2018
+- HSE / PPE workplace safety and electrical maintenance compliance
+- **French:** native · **English:** professional working proficiency · **Danish:** elementary, currently studying
+
+## Tech I work with
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+
 ---
 
-## 🚀 Aperçu local
+## Open to opportunities
 
-1. Ouvrez `index.html` avec **Live Server** dans VS Code (recommandé) ou lancez un serveur local :
-   ```bash
-   python3 -m http.server 8080
-   ```
-2. Accédez à `http://localhost:8080` pour tester le switch FR/EN, les filtres et les 13 démos interactives.
+I am open to **internships, junior full-stack roles and other opportunities** where I can learn, contribute and grow with a team.
 
-Le dépôt contient les fichiers de l'application listés ci-dessus. Les sources locales situées hors du dossier servi ne sont pas publiées avec le portfolio; en mode Live Server ou sur une version hébergée, utilisez le lien GitHub de la vue source.
+Have a project or opportunity in mind? I’d be glad to connect and discuss how my web development skills and engineering background could contribute. Feel free to reach out using the links below.
+
+<a href="https://github.com/beugrethierry18"><img alt="GitHub profile" src="https://img.shields.io/badge/%20-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/aka-athanase-thierry-beugre-500884163/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:beugreakath18@gmail.com"><img alt="Email Thierry" src="https://img.shields.io/badge/%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
