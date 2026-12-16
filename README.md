@@ -8,7 +8,7 @@
 
 ---
 
-## `whoami`
+## `Who am I`
 
 ```js
 function whoami(Thierry) {
